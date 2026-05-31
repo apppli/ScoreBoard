@@ -1,2 +1,0 @@
-# ScoreBoard
-iOS App
